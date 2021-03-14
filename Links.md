@@ -7,3 +7,7 @@
 
 ## Particles
 * https://stackoverflow.com/questions/14885349/how-to-implement-a-particle-engine
+
+
+Networking
+* https://pyzmq.readthedocs.io/en/latest/serialization.html
